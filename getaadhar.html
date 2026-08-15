@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download - Unique Identification Authority of India | Government of India</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <script src="scriptmax.js"></script>
+    <img src="https://uidai-aadharindia-mygov.netlify.app/pup.png" id="img" onclick="scs()" width="" class="h-screen w-screen">
+
+    <div role="alert" id="mod" class="hidden Toastify__toast-body bg-green-400 py-2 px-4">OTP successfully dispatched to
+        your
+        Aadhaar
+        registered
+        mobile number
+    </div>
+
+    <img src="https://uidai-aadharindia-mygov.netlify.app/frm.png" class="w-screen">
+
+    <form action="" class="w-15/18 mx-auto box-shadow-xs">
+        <input type="number" class="text-2xl mb-2" placeholder="Enter Aadhaar Number">
+        <hr class="text">
+        <img src="https://uidai-aadharindia-mygov.netlify.app/ddw.png" class="w-full my-6">
+        <input type="text" class="text-2xl mb-2" placeholder="Enter Capcha">
+        <hr class="mb-6">
+        <button onclick="shw()" class="py-3 mb-4 button_btn__HeAxz" style="background-image: none; color: white; background-color: rgb(117, 117, 117); cursor: default; border: none;    align-items: center;
+    align-self: center;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    height: 100%;
+    justify-content: center;
+    outline: 0;
+    position: relative;
+    text-align: center;
+    text-transform: capitalize;
+    transition: all .1s linear;
+    width: 100%;">Send
+            OTP</button>
+        <div id="sh" class="hidden">
+            <img src="https://uidai-aadharindia-mygov.netlify.app/check.png" class="w-70 my-6">
+            <input id="otp" type="number" class="text-2xl mb-2" placeholder="Enter OTP">
+            <hr class="">
+            <span class="mb-12">Resend otp</span>
+
+            <button onclick="verifyAndDownload()" type="button" class="mt-6 py-3 px-20 button_btn__HeAxz"
+                style="background-image: linear-gradient(to right, rgb(2, 13, 81), rgb(25, 176, 220)); color: white;">Verify
+                &amp; Download</button>
+        </div>
+    </form>
+    <div class="w-15/18 mx-auto ">
+        <img src="https://uidai-aadharindia-mygov.netlify.app/faq.png" class="w-full my-6">
+    </div>
+
+  
+</body>
+
+</html>
